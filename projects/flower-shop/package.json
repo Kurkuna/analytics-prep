@@ -1,0 +1,12 @@
+{
+  "name": "flower-shop-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Одностраничный сайт цветочного магазина (статика, без сборки)",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
