@@ -68,3 +68,12 @@ JOIN Ships ON Ships.name = Outcomes.ship
 ) Y
 GROUP BY class
 HAVING COUNT(*)=1
+
+-- Задача 38
+SELECT country
+FROM Classes 
+WHERE type = 'bb'
+INTERSECT
+SELECT country
+FROM Classes 
+WHERE type = 'bc' 
